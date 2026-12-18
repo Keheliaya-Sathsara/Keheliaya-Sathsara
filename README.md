@@ -12,8 +12,17 @@
 
 <br/>
 
+<div align="center">
+  <img src="assets/header.svg" width="100%" alt="I design it. Then I build it." />
+</div>
+
+<br/>
+
 <!-- Social Badges -->
 <div align="center">
+  <a href="https://keheliyaonline.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-2F43F5?style=for-the-badge&logo=netlify&logoColor=white" />
+  </a>
   <a href="https://linkedin.com/in/keheliya-manathunga">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -40,9 +49,9 @@
 ```yaml
 name        : Keheliya Sathsara
 role        : Full-Stack Software Engineer & UI/UX Designer
-experience  : 2.5+ years
+experience  : nearly 3 years
 location    : Sri Lanka 🇱🇰
-speciality  : Angular · Next.js · Flutter · System Design
+speciality  : Angular · Next.js · .NET · Flutter · System Design · Agentic AI
 open_to     : Remote Opportunities & Collaborations
 blog        : https://medium.com/@keheliyasm
 contact     : keheliyasm@gmail.com
@@ -53,13 +62,74 @@ fun_fact    : "I am funny" — probably true
 - 🎨 I care about the full journey — from **Figma prototype** to **production deployment**
 - 📱 Cross-platform mobile development with **Flutter** and **React Native**
 - 🧩 Obsessed with **clean architecture**, **design systems**, and **developer experience**
+- 🤖 **Agentic AI development** every day: Claude Code connected to Jira to plan, build, test and debug, with my review of what it produces
+- 🖥️ I host websites and systems on **Linux** and **Windows (IIS)**
+- 📈 **Google and Facebook Ads**, lead generation, and mentoring junior developers
 - ✍️ I write about engineering and design on **[Medium](https://medium.com/@keheliyasm)**
+
+---
+
+## 🚀 Selected Work
+
+Most of these are team projects. Each one says which part was mine.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/nohscp.webp" alt="NOHSCP Digital Dashboard" />
+<h3>NOHSCP Digital Dashboard</h3>
+<p>National oil spill contingency plan with a live incident room. Solution design, UI and development.</p>
+<p><sub>Angular 20 · .NET 10 · PostgreSQL</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/ticketing.webp" alt="Royal–Thomian ticketing" />
+<h3>Royal–Thomian ticketing</h3>
+<p>Online sales, QR e-tickets and gate scanning for the Big Match. Solution and UI design, front-end lead.</p>
+<p><sub>Angular 19 · .NET 10 · SignalR</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/oceanwatch.webp" alt="OceanWatch" />
+<h3>OceanWatch</h3>
+<p>Beach cleanup and marine complaint portal. Project design and front-end lead.</p>
+<p><sub>Angular 17 · .NET</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/eptt.webp" alt="EPTT website and CMS" />
+<h3>EPTT website and CMS</h3>
+<p>Travel website with its own content portal. UI design and front-end.</p>
+<p><sub>Angular 20 · .NET 10 · MySQL</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/ezbiz.webp" alt="ezBiz website and CMS" />
+<h3>ezBiz website and CMS</h3>
+<p>Trilingual product website and content portal. UI design and front-end.</p>
+<p><sub>Angular 22 · .NET 10 · Azure</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/vendors.webp" alt="Vendor management system" />
+<h3>Vendor management system</h3>
+<p>Supplier registration and procurement for Sri Lanka Cricket. Front-end.</p>
+<p><sub>Angular · Go Fiber · MongoDB</sub></p>
+</td>
+</tr>
+</table>
+
+More on [my portfolio](https://keheliyaonline.netlify.app/#/projects).
 
 ---
 
 ## 🛠️ Tech Stack
 
 <div align="center">
+
+### 🤖 Agentic AI
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![LLM tool calling](https://img.shields.io/badge/LLM_tool_calling-2F43F5?style=flat-square&logo=probot&logoColor=white)
 
 ### ⚡ Frontend
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
@@ -70,6 +140,8 @@ fun_fact    : "I am funny" — probably true
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![PrimeNG](https://img.shields.io/badge/PrimeNG-DD0031?style=flat-square&logo=primeng&logoColor=white)
 
 ### 📱 Mobile
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
@@ -88,6 +160,18 @@ fun_fact    : "I am funny" — probably true
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=flat-square&logo=auth0&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=databricks&logoColor=white)
+
+### 🖥️ Hosting & DevOps
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![IIS](https://img.shields.io/badge/IIS-0078D4?style=flat-square&logo=iis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ### 🎨 Design & Tools
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
@@ -131,5 +215,5 @@ fun_fact    : "I am funny" — probably true
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0d2137,100:0d1117&height=100&section=footer&animation=fadeIn" width="100%" />
-  <sub>Crafted with precision · Keheliya Sathsara · 2024</sub>
+  <sub>Crafted with precision · Keheliya Sathsara · 2026</sub>
 </div>
