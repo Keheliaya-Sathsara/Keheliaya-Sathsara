@@ -69,59 +69,6 @@ fun_fact    : "I am funny" — probably true
 
 ---
 
-## 🚀 Selected Work
-
-Most of these are team projects. Each one says which part was mine.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/nohscp.webp" alt="NOHSCP Digital Dashboard" />
-<h3>NOHSCP Digital Dashboard</h3>
-<p>National oil spill contingency plan with a live incident room. Solution design, UI and development.</p>
-<p><sub>Angular 20 · .NET 10 · PostgreSQL</sub></p>
-</td>
-<td width="50%" valign="top">
-<img src="assets/ticketing.webp" alt="Royal–Thomian ticketing" />
-<h3>Royal–Thomian ticketing</h3>
-<p>Online sales, QR e-tickets and gate scanning for the Big Match. Solution and UI design, front-end lead.</p>
-<p><sub>Angular 19 · .NET 10 · SignalR</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/oceanwatch.webp" alt="OceanWatch" />
-<h3>OceanWatch</h3>
-<p>Beach cleanup and marine complaint portal. Project design and front-end lead.</p>
-<p><sub>Angular 17 · .NET</sub></p>
-</td>
-<td width="50%" valign="top">
-<img src="assets/eptt.webp" alt="EPTT website and CMS" />
-<h3>EPTT website and CMS</h3>
-<p>Travel website with its own content portal. UI design and front-end.</p>
-<p><sub>Angular 20 · .NET 10 · MySQL</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/ezbiz.webp" alt="ezBiz website and CMS" />
-<h3>ezBiz website and CMS</h3>
-<p>Trilingual product website and content portal. UI design and front-end.</p>
-<p><sub>Angular 22 · .NET 10 · Azure</sub></p>
-</td>
-<td width="50%" valign="top">
-<img src="assets/vendors.webp" alt="Vendor management system" />
-<h3>Vendor management system</h3>
-<p>Supplier registration and procurement for Sri Lanka Cricket. Front-end.</p>
-<p><sub>Angular · Go Fiber · MongoDB</sub></p>
-</td>
-</tr>
-</table>
-
-More on [my portfolio](https://keheliyaonline.netlify.app/#/projects).
-
----
-
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -210,6 +157,59 @@ More on [my portfolio](https://keheliyaonline.netlify.app/#/projects).
 <div align="center">
   <img src="https://trophy.ryglcloud.net/?username=Keheliaya-Sathsara&theme=algolia&no-frame=true&no-bg=true&margin-w=6&column=8&v=2" width="100%" />
 </div>
+
+---
+
+## 🚀 Selected Work
+
+Most of these are team projects. Each one says which part was mine.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/nohscp.webp" alt="NOHSCP Digital Dashboard" />
+<h3>NOHSCP Digital Dashboard</h3>
+<p>National oil spill contingency plan with a live incident room. Solution design, UI and development.</p>
+<p><sub>Angular 20 · .NET 10 · PostgreSQL</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/ticketing.webp" alt="Royal–Thomian ticketing" />
+<h3>Royal–Thomian ticketing</h3>
+<p>Online sales, QR e-tickets and gate scanning for the Big Match. Solution and UI design, front-end lead.</p>
+<p><sub>Angular 19 · .NET 10 · SignalR</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/oceanwatch.webp" alt="OceanWatch" />
+<h3>OceanWatch</h3>
+<p>Beach cleanup and marine complaint portal. Project design and front-end lead.</p>
+<p><sub>Angular 17 · .NET</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/eptt.webp" alt="EPTT website and CMS" />
+<h3>EPTT website and CMS</h3>
+<p>Travel website with its own content portal. UI design and front-end.</p>
+<p><sub>Angular 20 · .NET 10 · MySQL</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/ezbiz.webp" alt="ezBiz website and CMS" />
+<h3>ezBiz website and CMS</h3>
+<p>Trilingual product website and content portal. UI design and front-end.</p>
+<p><sub>Angular 22 · .NET 10 · Azure</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/vendors.webp" alt="Vendor management system" />
+<h3>Vendor management system</h3>
+<p>Supplier registration and procurement for Sri Lanka Cricket. Front-end.</p>
+<p><sub>Angular · Go Fiber · MongoDB</sub></p>
+</td>
+</tr>
+</table>
+
+More on [my portfolio](https://keheliyaonline.netlify.app/#/projects).
 
 ---
 
