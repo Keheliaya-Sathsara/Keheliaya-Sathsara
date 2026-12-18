@@ -186,7 +186,7 @@ More on [my portfolio](https://keheliyaonline.netlify.app/#/projects).
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=keheliaya-sathsara&theme=github-compact&hide_border=true&area=true&area_color=58a6ff&line=58a6ff&point=58a6ff" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=keheliaya-sathsara&theme=github_dark" width="100%" />
 </div>
 
 <br/>
@@ -208,7 +208,7 @@ More on [my portfolio](https://keheliyaonline.netlify.app/#/projects).
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Keheliaya-Sathsara&theme=algolia&no-frame=true&no-bg=true&margin-w=6&column=7&v=2" width="100%" />
+  <img src="https://trophy.ryglcloud.net/?username=Keheliaya-Sathsara&theme=algolia&no-frame=true&no-bg=true&margin-w=6&column=8&v=2" width="100%" />
 </div>
 
 ---
